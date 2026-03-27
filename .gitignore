@@ -2,7 +2,6 @@
 Cargo.lock
 
 # Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -46,10 +45,9 @@ yarn-debug.log*
 yarn-error.log*
 
 # Env
-.env
-.env.*
 !.env.example
 
 # Misc
 *.bak
 *.tmp
+config.bat

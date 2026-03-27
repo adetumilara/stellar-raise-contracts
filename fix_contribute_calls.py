@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 import re
 
+import utils.transport
+import utils.session
 # Read the file
 with open('contracts/crowdfund/src/test.rs', 'r') as f:
     content = f.read()
